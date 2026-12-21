@@ -7,3 +7,12 @@ Visual materials, individual scene palettes, dimensional controls, arcade render
 
 ## v0.3.2
 All 37 original activities receive individually assigned procedural material environments, cached texture rendering, and refined panel bevels. No imported games were present. Existing mechanics remain unchanged. Browser visual testing not performed.
+
+## v0.3.3
+Reworked eleven tactile and musical activities with interpolated motion, procedural mechanical and percussion audio, chromatic instrument layouts, elastic slime and independently movable beads. Audio follows the existing Sound and Volume settings. Other activities unchanged.
+
+## v0.4.0 — Community arcade (online integration)
+Adds original hosted 2048 and IsoCity via an in-app frame, with external-site fallback, favorites and visible creator credits. Existing local activities are unchanged. External games require internet and follow their own privacy practices. Source archives could not be downloaded; no third-party code or assets are redistributed. Embedding and live gameplay have not been browser tested. Other proposed games are not included pending source and license review.
+
+## v0.4.1
+Eight original offline arcade games added. Existing games retained; 2048 and IsoCity remain externally hosted. New games use original procedural artwork and code, not imported repositories. Browser testing pending.
